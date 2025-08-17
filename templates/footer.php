@@ -1,0 +1,3 @@
+<?php
+// templates/footer.php
+?>
